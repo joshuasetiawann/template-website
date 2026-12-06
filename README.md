@@ -1,6 +1,17 @@
-# TemplateHub
+<div align="center">
+
+# 🎨 TemplateHub
 
 **Browse 500 website templates, then make one your own.**
+
+![HTML 5](https://img.shields.io/badge/HTML-5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=flat&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-C99500?style=flat&logo=javascript&logoColor=white)
+![Templates 500](https://img.shields.io/badge/Templates-500-238636?style=flat)
+
+</div>
+
+---
 
 TemplateHub is a gallery of standalone HTML, CSS, and JavaScript templates across 25 categories. Use it to explore layouts, practice front-end development, or start a customized website without a framework build step.
 
